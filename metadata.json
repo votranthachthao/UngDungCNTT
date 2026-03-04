@@ -1,0 +1,7 @@
+{
+  "name": "Hải cung diệu kỳ cùng cô Thảo Tin",
+  "description": "Trò chơi lớp học tương tác với nhận diện cử chỉ bàn tay và hiệu ứng đại dương.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
